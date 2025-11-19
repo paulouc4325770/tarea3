@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.bg-medium-sea-green {
+    background-color: #499b7c;
+}
